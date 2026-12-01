@@ -348,6 +348,8 @@ Turning scanned pages, PDFs and images into structured text. Almost entirely ope
 
 ---
 
+- **[PicYep](https://picyep.com)** — One browser studio for flagship image and video models: identity-consistent edits from up to 16 references, GIF and SVG output, accurate text rendering. | Free: 30 credits after email verification, no card | Best for: consistent faces, product shots and short clips | Catch: credit pool; paid tiers from $10/mo.
+
 ## Image editing & enhancement
 
 - **[Upscayl](https://upscayl.org)** — Open-source desktop upscaler (Real-ESRGAN) up to 16×. | Free: unlimited, AGPL-3.0 | Best for: privacy-conscious batch upscaling | Catch: needs a Vulkan-compatible GPU.
